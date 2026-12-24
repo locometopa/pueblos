@@ -24,6 +24,7 @@ DEFECTO = {
     "rutas": True,               # «Escapadas posibles» con mis pueblos por visitar cercanos
     "boton_tema": True,          # botón ☀/☾ para que quien visita cambie entre claro y oscuro
     "cielo_hora": True,          # el dibujo de la cabecera cambia con la hora: amanecer, día, atardecer, noche
+    "navidad": True,             # del 8 de diciembre al 6 de enero, el pueblo del dibujo se viste de Navidad
     "maqueta": "clasica",        # clasica | revista | album | moderna (aspecto de la página entera)
 }
 

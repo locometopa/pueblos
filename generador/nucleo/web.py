@@ -9,6 +9,7 @@ from . import diseno as D
 from . import extras as X
 from . import maquetas as MQ
 from . import mapa
+from . import navidad as NV
 from .datos import Almacen, normalizar, slugify
 
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
@@ -119,14 +120,14 @@ a{color:var(--acento)}
 .con-dibujo .cifras{margin-top:12px;gap:24px}
 .con-dibujo .cifras div{font-size:24px}
 .con-dibujo .cifras span{font-size:11.5px;margin-top:4px}
-.paisaje{position:relative;overflow:hidden;margin-top:-66px;pointer-events:none}
-.paisaje svg{display:block;width:100%;height:auto}
+.paisaje{position:relative;margin-top:-66px;pointer-events:none}
+.paisaje svg{display:block;width:100%;height:auto;overflow:visible}
 @media (max-width:700px){
   .cabecera.con-dibujo{padding-top:22px}
   .con-dibujo .cifras{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:14px}
   .con-dibujo .cifras div{font-size:20px}
   .con-dibujo .cifras span{font-size:10px;letter-spacing:.05em}
-  .paisaje{margin-top:10px}
+  .paisaje{margin-top:32px}
   .paisaje svg{width:185%;margin-left:-43%}
 }
 :root{--cielo-1:#bfe0ea;--cielo-2:#e7f1ec;--astro:#ffd25e;--nube:#fffaf0;--colina1:#a9c58a;--colina2:#7fa455;--colina3:#5a803a;
@@ -168,7 +169,7 @@ a{color:var(--acento)}
 }
 .cabecera.con-dibujo[data-momento] .paisaje .astro{transition:transform 1.5s ease,fill 1.5s ease}
 .cabecera.con-dibujo[data-momento="dia"]{--cielo-1:#a9d2ee;--cielo-2:#e4eff1;--astro:#ffd25e;--nube:#ffffff}
-.cabecera.con-dibujo[data-momento="dia"] .paisaje .astro{transform:translate(130px,-40px)}
+.cabecera.con-dibujo[data-momento="dia"] .paisaje .astro{transform:translate(110px,-78px)}
 .cabecera.con-dibujo[data-momento="dia"] .paisaje .nubes{opacity:.95}
 .cabecera.con-dibujo[data-momento="amanecer"]{--cielo-1:#f2b5a7;--cielo-2:#fbe3c8;--astro:#ffb161;--nube:#ffe6dc}
 .cabecera.con-dibujo[data-momento="amanecer"] .paisaje .astro{transform:translateY(16px)}
@@ -180,7 +181,7 @@ a{color:var(--acento)}
   --colina2:#1f2823;--colina3:#17201a;--montana:#1e2636;--tronco:#2e2820;--pared:#585060;--pared2:#4b4452;--tejado:#6b3a35;--tejado2:#73403a;--tejado3:#5a4438;
   --ventana:#ffcf6b;--arbol:#16231a;--camino:#3b3a44;--tinta:#f1eadc;--tinta-2:#c3b9a9}
 .cabecera.con-dibujo[data-momento="noche"] .paisaje .astro{transform-box:fill-box;transform-origin:center;
-  transform:translate(-415px,-14px) scale(.55);filter:drop-shadow(0 0 7px rgba(255,246,222,.55))}
+  transform:translate(-385px,-52px) scale(.55);filter:drop-shadow(0 0 7px rgba(255,246,222,.55))}
 .cabecera.con-dibujo[data-momento="noche"] .paisaje .estrellas{opacity:.85}.cabecera.con-dibujo[data-momento="noche"] .paisaje .nubes{opacity:.35}
 .cabecera.con-dibujo[data-momento="noche"] .paisaje .campana,.cabecera.con-dibujo[data-momento="noche"] .paisaje .puerta{fill:#2a2230}
 .cabecera.con-dibujo[data-momento="noche"] .sello{color:#f0a37f}
@@ -717,7 +718,8 @@ def _pagina(titulo: str, cuerpo: str, raiz: str, descripcion: str = "", js: str 
                if _DISENO["boton_tema"] else "")
     boton_tema = (f'<button class="boton-tema" type="button" data-def="{tema_def}" aria-label="Cambiar a modo oscuro" '
                   f'title="Claro / oscuro">☾</button>' if _DISENO["boton_tema"] else "")
-    js_fondo = (JS_TEMA if _DISENO["boton_tema"] else "") + (JS_CIELO if _DISENO["cielo_hora"] else "")
+    js_fondo = (JS_TEMA if _DISENO["boton_tema"] else "") + (JS_CIELO if _DISENO["cielo_hora"] else "") \
+        + (NV.JS if _DISENO["navidad"] else "")
     return f"""<!doctype html>
 <html lang="es"{tema_attr}>
 <head>
@@ -932,14 +934,15 @@ def _indice(pueblos: list, cfg, pendientes=(), rutas=()) -> str:
     elif estilo == "sencilla":
         cabecera = f'<header class="cabecera sencilla"><div class="envoltorio">{textos}</div></header>'
     else:
+        nv = _DISENO["navidad"]
         cabecera = f"""<header class="cabecera con-dibujo"><div class="envoltorio">{textos}
 </div>
   <div class="paisaje" aria-hidden="true"><svg viewBox="0 96 1440 204" preserveAspectRatio="xMidYMax meet">
-    <g class="estrellas"><circle cx="140" cy="100" r="1.6"/><circle cx="260" cy="130" r="1.2"/><circle cx="420" cy="96" r="1.4"/><circle cx="610" cy="112" r="1.1"/>
+    <g class="estrellas"><circle cx="560" cy="52" r="1.3"/><circle cx="690" cy="22" r="1.5"/><circle cx="880" cy="58" r="1.2"/><circle cx="1000" cy="14" r="1.6"/><circle cx="1130" cy="62" r="1.3"/><circle cx="1240" cy="24" r="1.5"/><circle cx="1350" cy="66" r="1.2"/><circle cx="140" cy="100" r="1.6"/><circle cx="260" cy="130" r="1.2"/><circle cx="420" cy="96" r="1.4"/><circle cx="610" cy="112" r="1.1"/>
       <circle cx="760" cy="98" r="1.6"/><circle cx="930" cy="126" r="1.2"/><circle cx="1010" cy="100" r="1.4"/><circle cx="1290" cy="104" r="1.6"/><circle cx="1380" cy="130" r="1.1"/></g>
     <path class="montana" d="M0 130 L120 102 L210 124 L320 100 L440 126 L560 106 L690 128 L800 104 L930 122 L1050 100 L1180 126 L1300 104 L1440 122 V300 H0Z"/>
     <circle class="astro" cx="1150" cy="138" r="38"/>
-    <g class="nubes"><ellipse cx="320" cy="122" rx="70" ry="12"/><ellipse cx="380" cy="112" rx="50" ry="10"/><ellipse cx="900" cy="104" rx="60" ry="10"/></g>
+    <g class="nubes"><ellipse cx="320" cy="122" rx="70" ry="12"/><ellipse cx="380" cy="112" rx="50" ry="10"/><ellipse cx="900" cy="104" rx="60" ry="10"/></g>{NV.CIELO if nv else ""}
     <path class="colina1" d="M0 190 C180 120 300 150 460 120 C620 90 760 150 900 118 C1060 82 1220 130 1440 100 V300 H0Z"/>
     <path class="colina2" d="M0 220 C200 170 380 200 560 175 C760 148 920 205 1100 178 C1260 155 1360 185 1440 170 V300 H0Z"/>
     <g transform="translate(560 120)">
@@ -961,14 +964,14 @@ def _indice(pueblos: list, cfg, pendientes=(), rutas=()) -> str:
       <circle class="arbol" cx="-96" cy="100" r="18"/><circle class="arbol" cx="-112" cy="110" r="12"/><circle class="arbol" cx="-80" cy="110" r="12"/><circle class="arbol" cx="-96" cy="86" r="13"/>
       <rect class="tronco" x="389" y="106" width="6" height="26" rx="2"/>
       <circle class="arbol" cx="392" cy="96" r="19"/><circle class="arbol" cx="375" cy="108" r="13"/><circle class="arbol" cx="409" cy="108" r="13"/><circle class="arbol" cx="392" cy="80" r="14"/>
-      <circle class="arbol" cx="-42" cy="126" r="10"/><circle class="arbol" cx="-30" cy="129" r="7"/>
+      <circle class="arbol" cx="-42" cy="126" r="10"/><circle class="arbol" cx="-30" cy="129" r="7"/>{NV.PUEBLO if nv else ""}
     </g>
     <path class="colina3" d="M0 260 C240 225 420 262 640 238 C860 214 1040 262 1240 236 C1330 225 1400 232 1440 228 V300 H0Z"/>
     <g class="arbol"><circle cx="118" cy="252" r="13"/><circle cx="138" cy="256" r="9"/><circle cx="96" cy="258" r="8"/>
       <circle cx="1328" cy="250" r="13"/><circle cx="1308" cy="256" r="9"/><circle cx="1352" cy="257" r="8"/></g>
-    <path class="camino" d="M700 300 C720 270 690 255 740 238"/>
+    <path class="camino" d="M700 300 C720 270 690 255 740 238"/>{NV.SUELO if nv else ""}
     <path class="suelo" d="M0 300 V285 C300 270 600 292 900 280 C1150 270 1300 288 1440 282 V300Z"/>
-  </svg></div>
+  </svg></div>{NV.NIEVE if nv else ""}
 </header>"""
     lista_pueblos = f"""<nav class="filtros" aria-label="Filtros"><div class="envoltorio">
   <input id="buscar" type="search" placeholder="Buscar un pueblo, provincia…" aria-label="Buscar">
@@ -1354,7 +1357,7 @@ def generar(almacen: Almacen, cfg, destino: Path, avisar=print) -> int:
         _copiar_si_cambia(Path(logo), destino / "logo.png")
     elif (destino / "logo.png").exists():
         (destino / "logo.png").unlink()
-    estilo = D.css_final(CSS.strip() + X.CSS + X.CSS_FICHA + X.CSS_FIESTAS + X.CSS_NOTAS + X.CSS_MINI + X.CSS_FUENTES + X.CSS_ULTIMA + X.CSS_RUTAS + CSS_RUTAS_M + MQ.CSS, _DISENO)
+    estilo = D.css_final(CSS.strip() + X.CSS + X.CSS_FICHA + X.CSS_FIESTAS + X.CSS_NOTAS + X.CSS_MINI + X.CSS_FUENTES + X.CSS_ULTIMA + X.CSS_RUTAS + CSS_RUTAS_M + (NV.CSS if _DISENO["navidad"] else "") + MQ.CSS, _DISENO)
     for p in pueblos:
         p["_cerca"] = X.cercanos(p, pueblos)
     # web instalable: iconos, manifiesto y service worker (o uno que se borra si la opción está apagada)
