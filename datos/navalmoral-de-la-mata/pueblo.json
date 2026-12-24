@@ -6,7 +6,9 @@
   "pais": "España",
   "lat": 39.891548,
   "lon": -5.540719,
-  "fechas_visita": [],
+  "fechas_visita": [
+    "2026-12-24"
+  ],
   "wiki": {
     "titulo": "Navalmoral de la Mata",
     "url": "https://es.wikipedia.org/wiki/Navalmoral_de_la_Mata",
@@ -64,8 +66,39 @@
   },
   "texto_ia": "",
   "notas": "",
-  "fotos": [],
-  "portada": "",
+  "fotos": [
+    {
+      "archivo": "wmy1ppc8l000.jpg",
+      "fecha": "2026-12-24",
+      "pie": "",
+      "original": "1000092276.jpg|3851614"
+    },
+    {
+      "archivo": "wmy1ppch2001.jpg",
+      "fecha": "2026-12-24",
+      "pie": "",
+      "original": "1000092275.jpg|3857997"
+    },
+    {
+      "archivo": "wmy1ppcq0002.jpg",
+      "fecha": "2026-12-24",
+      "pie": "",
+      "original": "1000092274.jpg|4560211"
+    },
+    {
+      "archivo": "wmy1ppd0d003.jpg",
+      "fecha": "2026-12-24",
+      "pie": "",
+      "original": "1000092273.jpg|4957938"
+    },
+    {
+      "archivo": "wmy1ppd9h004.jpg",
+      "fecha": "2026-12-24",
+      "pie": "",
+      "original": "1000092268.jpg|4196064"
+    }
+  ],
+  "portada": "wmy1ppc8l000.jpg",
   "publicar": true,
   "estado": "visitado",
   "bonito": false,
@@ -73,5 +106,5 @@
   "revisado": false,
   "wikidata": "",
   "creado": "2026-12-24 16:23",
-  "modificado": "2026-12-24 16:23"
+  "modificado": "2026-12-24 16:24"
 }
