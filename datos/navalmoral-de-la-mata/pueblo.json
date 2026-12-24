@@ -1,0 +1,77 @@
+{
+  "slug": "navalmoral-de-la-mata",
+  "nombre": "Navalmoral de la Mata",
+  "provincia": "Cáceres",
+  "comunidad": "Extremadura",
+  "pais": "España",
+  "lat": 39.891548,
+  "lon": -5.540719,
+  "fechas_visita": [],
+  "wiki": {
+    "titulo": "Navalmoral de la Mata",
+    "url": "https://es.wikipedia.org/wiki/Navalmoral_de_la_Mata",
+    "extracto": "Navalmoral de la Mata es un municipio y localidad española del noreste de la provincia de Cáceres, en la comunidad autónoma de Extremadura. El término municipal cuenta con una población de 17 483 habitantes (INE 2026), que lo convierten en el tercero más poblado de la provincia y el octavo de la región. La localidad, que posee el título de villa, es capital del partido judicial n.º 3 de la provincia.\nFundada a finales del siglo XIV como alquería de la campana de la Mata en la comunidad de villa y tierra de Plasencia, la localidad obtuvo la picota (rollo) jurisdiccional al obtener la condición de villa en 1663​ y en 1834 se convirtió en la capital del partido judicial homónimo. A lo largo del siglo XX, Navalmoral se consolidó como la localidad más importante del noreste de Extremadura, gracias a su crecimiento demográfico. Se encuentra en un cruce de caminos entre las autovías A-5 y EX-A1, el ferrocarril de Madrid a Lisboa y las principales localidades de las mancomunidades del Campo Arañuelo, La Vera y Villuercas-Ibores-Jara. El municipio, con una superficie de 155,96 km², no pertenece a ninguna mancomunidad.​",
+    "desambiguacion": false,
+    "wikidata": "Q965529",
+    "poblacion": 17352,
+    "poblacion_anio": "2025",
+    "altitud": 291,
+    "superficie": 155.96,
+    "escudo": "https://commons.wikimedia.org/wiki/Special:FilePath/Escudo_de_Navalmoral_de_la_Mata.svg?width=160",
+    "web": "http://www.aytonavalmoral.es/",
+    "secciones": [
+      {
+        "clave": "historia",
+        "titulo": "Historia",
+        "texto": "▸ Prehistoria y Antigüedad\nLos primeros homínidos llegados a la península ibérica recorren y se establecen en las terrazas del Tajo y el Tiétar, donde quedaron importantes asentamientos y restos del Hombre de Cromañón.\nDespués llegaron los romanos, asimilan y enriquecen las culturas indígenas precedentes (incluyendo la vettona, con tantas raíces en nuestra comarca, como los llamativos verracos), y nos dejan un importante legado: villas, puentes, templos, calzadas, fuentes y baños, minas, inscripciones y un largo etcétera. Como en el caso anterior, tampoco se olvidaron de residir en lo que hoy es el término de Navalmoral, donde han aparecido huellas de su civilización y estancia.\n\n▸ Edad Media y Moderna\n\nTras el paso de los visigodos, de los que también aparecen restos en la zona, serían los árabes quienes siguen reutilizando los antiguos caminos del Arañuelo, sobre todo la anterior calzada romana.\nEsto tendrá continuidad tras la conquista y repoblación cristiana medieval. …"
+      },
+      {
+        "clave": "patrimonio",
+        "titulo": "Patrimonio",
+        "texto": "Navalmoral de la Mata tiene los siguientes monumentos:​\n\nIglesia parroquial católica bajo las advocaciones de Nuestra Señora de las Angustias y de la iglesia parroquial católica San Andrés Apóstol bajo la advocaciones de San Andrés Apóstol, ermita de la Virgen de las Angustias y ermita de San Isidro, edificada en el siglo XX por suscripción popular de los vecinos del barrio del Cerro y La Peligrosa, ahora Cinco Barrios, en la archidiócesis de Mérida-Badajoz, diócesis de Plasencia, arciprestazgo de Navalmoral de la Mata.​\nRollo o picota de 1637, símbolo de la formación de la villa en 1636;\nCasa consistorial, construida en 1892 en la plaza de España;\nCaños Viejos, fuente de 1791;\nEdificios de la Fundación Concha, uno de 1885 y otro de 1926;\nCasa de Comillas, del siglo XVIII.\nAntiguo mercado de abastos, ahora Teatro de Navalmoral de la Mata, obra de Matilde Peralta del Amo (2007-2011)."
+      },
+      {
+        "clave": "cultura",
+        "titulo": "Cultura",
+        "texto": "▸ Festividades\nLas fiestas más importantes de Navalmoral de la Mata son San Miguel, los Calbotes, San Andrés, el baile de las Candelas, la fiesta de la Virgen de las Angustias (patrona del pueblo) y los Carnavales.\n\nSan Miguel: según las Sagradas Escrituras, ante la rebelión de Lucifer el arcángel San Miguel capitaneó a los ángeles buenos contra los ángeles malos. Por eso, la iglesia lo venera como defensor contra el mal, es el que tiene que pesar las almas el día del Juicio Final. Se le representa con espada y balanza, dando muerte al dragón. La devoción por San Miguel es muy antigua. Debido a las crisis agrarias, San Miguel desapareció a mediados de los años 70, pero volvieron a celebrarse por la iniciativa del alcalde en 1983. A lo largo de los años se han ido asociando a esta fiesta actividades como el concurso de albañilería, la feria de artesanía, o la feria del automóvil.\nLos Calbotes: el calbote es el nombre con el que se designa en zonas de las provincias de Cáceres, Ávila, Salamanca y Zamora a la castaña asada. El día de los calbotes lo celebra generalmente la población morala más joven, que pasa el fin de semana en el campo de rave, coincidiendo con la festividad de Todos los Santos y asa castañas.\nSan Andrés: es el día 30 de noviembre, pero las fiestas religiosas se inician nueve días antes, con la Novena. San Andrés es el patrón de Navalmoral. La parroquia solicita la colaboración de algún colectivo o grupo de amigos de Navalmoral para colaborar en la organización de las fiestas patronales. …"
+      }
+    ],
+    "patron": "Virgen de los Dolores",
+    "que_ver": [
+      {
+        "nombre": "iglesia de San Andrés Apóstol",
+        "url": "https://es.wikipedia.org/wiki/Iglesia_de_San_Andr%C3%A9s_Ap%C3%B3stol_(Navalmoral_de_la_Mata)",
+        "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Iglesia_parroquial_San_Andr%C3%A9s_Ap%C3%B3stol%28Navalmoral_de_la_Mata%29.jpg/500px-Iglesia_parroquial_San_Andr%C3%A9s_Ap%C3%B3stol%28Navalmoral_de_la_Mata%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credito": {
+          "autor": "Ismavm95",
+          "licencia": "CC BY-SA 4.0",
+          "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+          "fuente": "https://commons.wikimedia.org/wiki/File:Iglesia_parroquial_San_Andr%C3%A9s_Ap%C3%B3stol(Navalmoral_de_la_Mata).jpg"
+        }
+      },
+      {
+        "nombre": "Museo Arqueológico de la Fundación Concha",
+        "url": "https://www.wikidata.org/wiki/Q63861124",
+        "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Navalmoral_de_la_Mata_-_Museo_Arqueol%C3%B3gico-Fundaci%C3%B3n_Concha_2.jpg/500px-Navalmoral_de_la_Mata_-_Museo_Arqueol%C3%B3gico-Fundaci%C3%B3n_Concha_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credito": {
+          "autor": "Zarateman",
+          "licencia": "CC0",
+          "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "fuente": "https://commons.wikimedia.org/wiki/File:Navalmoral_de_la_Mata_-_Museo_Arqueol%C3%B3gico-Fundaci%C3%B3n_Concha_2.jpg"
+        }
+      }
+    ]
+  },
+  "texto_ia": "",
+  "notas": "",
+  "fotos": [],
+  "portada": "",
+  "publicar": true,
+  "estado": "visitado",
+  "bonito": false,
+  "magico": false,
+  "revisado": false,
+  "wikidata": "",
+  "creado": "2026-12-24 16:23",
+  "modificado": "2026-12-24 16:23"
+}
