@@ -1,0 +1,105 @@
+{
+  "slug": "oropesa",
+  "nombre": "Oropesa",
+  "provincia": "Toledo",
+  "comunidad": "Castilla-La Mancha",
+  "pais": "España",
+  "lat": 39.917226,
+  "lon": -5.174752,
+  "fechas_visita": [],
+  "wiki": {
+    "titulo": "Oropesa (Toledo)",
+    "url": "https://es.wikipedia.org/wiki/Oropesa_(Toledo)",
+    "extracto": "Oropesa es un municipio y localidad española de la provincia de Toledo, en la comunidad autónoma de Castilla-La Mancha. El término municipal tiene una población de 2628 habitantes (INE 2026).",
+    "desambiguacion": false,
+    "wikidata": "Q747273",
+    "poblacion": 2587,
+    "poblacion_anio": "2025",
+    "altitud": 425,
+    "superficie": 337,
+    "escudo": "https://commons.wikimedia.org/wiki/Special:FilePath/Escudo_de_Oropesa.svg?width=160",
+    "web": "http://www.oropesa.es",
+    "secciones": [
+      {
+        "clave": "historia",
+        "titulo": "Historia",
+        "texto": "Fue conquistada por los romanos, luego por los árabes y reconquistada en el siglo XI, formó parte de la Comunidad de Villa y Tierra de Ávila. Aparece citada por primera vez en un documento fechado el 9 de julio de 1277 en el que Alfonso X manda a Pedro Martínez que se dirija a Oropesa y Torralba y obligue a restituir a los que habían entrado en el donadío de Velada los daños causados a Velasco Velázquez.​ En aquella época pertenecía a la Orden de Santa María de España.\nEn 1366 Enrique II le concedió el señorío de esta villa a García Álvarez de Toledo, como recompensa a su renuncia del maestrazgo de la Orden de Santiago y también por otros servicios prestados. Su descendiente, Fernando Álvarez de Toledo y Herrera, fue el primer conde de Oropesa, nombrado por los Reyes Católicos.\nEn su término existieron diferentes poblaciones, hoy ya destruidas, como la de Aravalles, en el camino que va a Parrillas, Guadiervás altas y bajas, a las orillas del río Guadyerbas o Fuente del Maestro, en el camino que va a El Puente del Arzobispo. De otros despoblados como los de Aldehuela, Ruimartin y Fuente de Cantos, se tienen noticias de su existencia, aunque no se pueda fijar dónde estuvieron situados.​\nA mediados del siglo XIX tenía 330 casas y el presupuesto municipal ascendía a 45 567 reales de los cuales 4400 eran para pagar al secretario.​ El nombre de la localidad aparece en la estrofa 1702​ del Libro de buen amor del arcipreste de Hita."
+      },
+      {
+        "clave": "cultura",
+        "titulo": "Cultura",
+        "texto": "▸ Patrimonio\n\nCastillo de Oropesa: El castillo de Oropesa es una construcción ubicada en el lado norte de la villa de Oropesa (Toledo), localidad enclavada en el extremo occidental de la provincia de Toledo. Lo forman dos edificios, conocidos como el castillo viejo o “patio musulmán”, datado de los siglos XII y XIII y el nuevo, datado en los siglos XIV y XV, ambos adosados, el uno junto al otro. La historia de estas construcciones pertenece, pues, a dos épocas sucesivas de la Edad Media, la musulmana (castillo viejo o “patio musulmán”) y la cristiana (castillo nuevo), pero que han seguido caminos paralelos, vinculados al devenir de la familia de los Álvarez de Toledo y al Condado del Señorío de Oropesa. Formado por dos construcciones, una antigua y otra nueva, la antigua data de tiempo de los árabes, y fue levantada sobre una estructura romana de planta rectangular y torres circulares. La nueva, comenzada a construir por una de las ramas de los miembros de la Casa de Álvarez de Toledo, los luego condes de Oropesa, aproximadamente en 1402, también posee una planta rectangular, en cambio, sus torres son diferentes. En su interior está situada una gran plaza a la cual sólo se puede acceder por una puerta siempre vigilada por una de sus torres, a la que se accede por una rampa escalonada de la cual se dice que es una de las más famosas de España. El patio de armas, donde hoy en día se celebran actos culturales, es un gran rectángulo que recoge las infraestructuras de la fortaleza. …"
+      }
+    ],
+    "gentilicio": "Oropesano",
+    "que_ver": [
+      {
+        "nombre": "Castillo de Oropesa",
+        "url": "https://es.wikipedia.org/wiki/Castillo_de_Oropesa",
+        "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Oropesa_-_Castillo_1.jpg/500px-Oropesa_-_Castillo_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credito": {
+          "autor": "Zarateman",
+          "licencia": "CC0",
+          "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "fuente": "https://commons.wikimedia.org/wiki/File:Oropesa_-_Castillo_1.jpg"
+        }
+      },
+      {
+        "nombre": "Palacio Nuevo",
+        "url": "https://es.wikipedia.org/wiki/Palacio_Nuevo_(Oropesa)",
+        "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Oropesa_Castillo-Palacio_991.jpg/500px-Oropesa_Castillo-Palacio_991.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credito": {
+          "autor": "GFreihalter",
+          "licencia": "CC BY-SA 3.0",
+          "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+          "fuente": "https://commons.wikimedia.org/wiki/File:Oropesa_Castillo-Palacio_991.jpg"
+        }
+      },
+      {
+        "nombre": "Colegio de los Jesuitas",
+        "url": "https://es.wikipedia.org/wiki/Colegio_de_los_Jesuitas_(Oropesa)",
+        "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Colegio_de_los_Jesuitas_Oropesa.jpg/500px-Colegio_de_los_Jesuitas_Oropesa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credito": {
+          "autor": "Ivancarmonab",
+          "licencia": "CC BY-SA 3.0 es",
+          "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "fuente": "https://commons.wikimedia.org/wiki/File:Colegio_de_los_Jesuitas_Oropesa.jpg"
+        }
+      },
+      {
+        "nombre": "Iglesia de Nuestra Señora de la Asunción",
+        "url": "https://es.wikipedia.org/wiki/Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_(Oropesa)",
+        "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_en_Oropesa.jpg/500px-Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_en_Oropesa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credito": {
+          "autor": "Ivancarmonab",
+          "licencia": "CC BY-SA 3.0 es",
+          "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "fuente": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_en_Oropesa.jpg"
+        }
+      },
+      {
+        "nombre": "iglesia de San Bernardo",
+        "url": "https://www.wikidata.org/wiki/Q28792451",
+        "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Oropesa_-_Iglesia_de_San_Bernardo_4.jpg/500px-Oropesa_-_Iglesia_de_San_Bernardo_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credito": {
+          "autor": "Zarateman",
+          "licencia": "CC0",
+          "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "fuente": "https://commons.wikimedia.org/wiki/File:Oropesa_-_Iglesia_de_San_Bernardo_4.jpg"
+        }
+      }
+    ]
+  },
+  "texto_ia": "",
+  "notas": "",
+  "fotos": [],
+  "portada": "",
+  "publicar": true,
+  "estado": "visitado",
+  "bonito": false,
+  "magico": false,
+  "revisado": false,
+  "wikidata": "",
+  "creado": "2026-12-25 20:38",
+  "modificado": "2026-12-25 20:38"
+}
