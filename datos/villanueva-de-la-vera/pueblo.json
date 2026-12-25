@@ -6,7 +6,9 @@
   "pais": "España",
   "lat": 40.128817,
   "lon": -5.462651,
-  "fechas_visita": [],
+  "fechas_visita": [
+    "2026-12-25"
+  ],
   "wiki": {
     "titulo": "Villanueva de la Vera",
     "url": "https://es.wikipedia.org/wiki/Villanueva_de_la_Vera",
@@ -58,8 +60,39 @@
   },
   "texto_ia": "",
   "notas": "",
-  "fotos": [],
-  "portada": "",
+  "fotos": [
+    {
+      "archivo": "wmy3eh00y000.jpg",
+      "fecha": "2026-12-25",
+      "pie": "",
+      "original": "1000092478.jpg|2108640"
+    },
+    {
+      "archivo": "wmy3eh0al001.jpg",
+      "fecha": "2026-12-25",
+      "pie": "",
+      "original": "1000092480.jpg|3921498"
+    },
+    {
+      "archivo": "wmy3eh0lo002.jpg",
+      "fecha": "2026-12-25",
+      "pie": "",
+      "original": "1000092481.jpg|3507855"
+    },
+    {
+      "archivo": "wmy3eh0xk003.jpg",
+      "fecha": "2026-12-25",
+      "pie": "",
+      "original": "1000092482.jpg|3023747"
+    },
+    {
+      "archivo": "wmy3eh18t004.jpg",
+      "fecha": "2026-12-25",
+      "pie": "",
+      "original": "1000092483.jpg|1709243"
+    }
+  ],
+  "portada": "wmy3eh00y000.jpg",
   "publicar": true,
   "estado": "visitado",
   "bonito": false,
@@ -67,5 +100,5 @@
   "revisado": false,
   "wikidata": "",
   "creado": "2026-12-25 20:44",
-  "modificado": "2026-12-25 20:44"
+  "modificado": "2026-12-25 20:45"
 }
