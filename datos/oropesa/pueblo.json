@@ -6,7 +6,9 @@
   "pais": "España",
   "lat": 39.917226,
   "lon": -5.174752,
-  "fechas_visita": [],
+  "fechas_visita": [
+    "2026-12-25"
+  ],
   "wiki": {
     "titulo": "Oropesa (Toledo)",
     "url": "https://es.wikipedia.org/wiki/Oropesa_(Toledo)",
@@ -92,8 +94,81 @@
   },
   "texto_ia": "",
   "notas": "",
-  "fotos": [],
-  "portada": "",
+  "fotos": [
+    {
+      "archivo": "wmy3e944b000.jpg",
+      "fecha": "2026-12-25",
+      "pie": "",
+      "original": "1000092454.jpg|4106533"
+    },
+    {
+      "archivo": "wmy3e94fj001.jpg",
+      "fecha": "2026-12-25",
+      "pie": "",
+      "original": "1000092461.jpg|4596285"
+    },
+    {
+      "archivo": "wmy3e94ul002.jpg",
+      "fecha": "2026-12-25",
+      "pie": "",
+      "original": "1000092464.jpg|4277548"
+    },
+    {
+      "archivo": "wmy3e95am003.jpg",
+      "fecha": "2026-12-25",
+      "pie": "",
+      "original": "1000092465.jpg|4387897"
+    },
+    {
+      "archivo": "wmy3e95ox004.jpg",
+      "fecha": "2026-12-25",
+      "pie": "",
+      "original": "1000092467.jpg|2998880"
+    },
+    {
+      "archivo": "wmy3e965g005.jpg",
+      "fecha": "2026-12-25",
+      "pie": "",
+      "original": "1000092471.jpg|5355657"
+    },
+    {
+      "archivo": "wmy3e96ju006.jpg",
+      "fecha": "2026-12-25",
+      "pie": "",
+      "original": "1000092472.jpg|4874380"
+    },
+    {
+      "archivo": "wmy3e96w1007.jpg",
+      "fecha": "2026-12-25",
+      "pie": "",
+      "original": "1000092473.jpg|4690505"
+    },
+    {
+      "archivo": "wmy3e97a5008.jpg",
+      "fecha": "2026-12-25",
+      "pie": "",
+      "original": "1000092474.jpg|4222746"
+    },
+    {
+      "archivo": "wmy3e97ox009.jpg",
+      "fecha": "2026-12-25",
+      "pie": "",
+      "original": "1000092475.jpg|4278871"
+    },
+    {
+      "archivo": "wmy3e983t00a.jpg",
+      "fecha": "2026-12-25",
+      "pie": "",
+      "original": "1000092469.jpg|4314722"
+    },
+    {
+      "archivo": "wmy3e98jf00b.jpg",
+      "fecha": "2026-12-25",
+      "pie": "",
+      "original": "1000092470.jpg|4980784"
+    }
+  ],
+  "portada": "wmy3e944b000.jpg",
   "publicar": true,
   "estado": "visitado",
   "bonito": false,
@@ -101,5 +176,5 @@
   "revisado": false,
   "wikidata": "",
   "creado": "2026-12-25 20:38",
-  "modificado": "2026-12-25 20:38"
+  "modificado": "2026-12-25 20:39"
 }
