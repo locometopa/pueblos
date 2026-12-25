@@ -96,12 +96,6 @@
   "notas": "",
   "fotos": [
     {
-      "archivo": "wmy3e944b000.jpg",
-      "fecha": "2026-12-25",
-      "pie": "",
-      "original": "1000092454.jpg|4106533"
-    },
-    {
       "archivo": "wmy3e94fj001.jpg",
       "fecha": "2026-12-25",
       "pie": "",
@@ -168,7 +162,7 @@
       "original": "1000092470.jpg|4980784"
     }
   ],
-  "portada": "wmy3e944b000.jpg",
+  "portada": "wmy3e95am003.jpg",
   "publicar": true,
   "estado": "visitado",
   "bonito": false,
@@ -176,5 +170,5 @@
   "revisado": false,
   "wikidata": "",
   "creado": "2026-12-25 20:38",
-  "modificado": "2026-12-25 20:40"
+  "modificado": "2026-12-25 20:43"
 }
