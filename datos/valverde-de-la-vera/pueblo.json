@@ -1,0 +1,99 @@
+{
+  "slug": "valverde-de-la-vera",
+  "nombre": "Valverde de la Vera",
+  "provincia": "Cáceres",
+  "comunidad": "Extremadura",
+  "pais": "España",
+  "lat": 40.122486,
+  "lon": -5.494303,
+  "fechas_visita": [],
+  "wiki": {
+    "titulo": "Valverde de la Vera",
+    "url": "https://es.wikipedia.org/wiki/Valverde_de_la_Vera",
+    "extracto": "Valverde de la Vera es un municipio y localidad española de la provincia de Cáceres, en la comunidad autónoma de Extremadura. El término municipal, ubicado en la mancomunidad de La Vera, tiene una población de 456 habitantes (INE 2026).",
+    "desambiguacion": false,
+    "wikidata": "Q1642209",
+    "poblacion": 428,
+    "poblacion_anio": "2025",
+    "altitud": 509,
+    "superficie": 47,
+    "escudo": "https://commons.wikimedia.org/wiki/Special:FilePath/Escudo_de_Valverde_de_la_Vera_(Cáceres).svg?width=160",
+    "web": "http://www.valverdevera.com/",
+    "secciones": [
+      {
+        "clave": "historia",
+        "titulo": "Historia",
+        "texto": "El señorío de Valverde tiene una historia compleja. No se sabe bien en qué circunstancias se fundaría la aldea de Valverde (en cuanto a la villa sí), pero debemos pensar que tal hecho estaría directamente enlazado con la necesidad de ampliar el poblamiento de estos territorios después de la Reconquista y, sobre todo, con la fundación de Plasencia por Alfonso VIII de Castilla, a finales del siglo XII.\nAún en el año 1254, no tendría parroquia, pues su iglesia no se cita en los Estatutos de entonces de la catedral de Plasencia, para el diezmatorio, que datan de esta fecha. Se cree que a finales del siglo XIII, Valverde contaría con censo necesario, porque en ese tiempo, antes de morir el rey Sancho IV de Castilla, entre 1284 y 1295, donó el pueblo en calidad de señorío a Nuño Pérez de Monroy, notario mayor de Castilla, abad de Santander, archidiácono de Campóo y canciller y confesor de la reina María de Molina. Le confirmó la donación, su hijo Fernando IV de Castilla, el día 21 de abril de 1309, en calidad de villa.\nLa muerte del abad, el 2 de agosto de 1326, hizo que heredase el señorío su hermano Fernán Pérez de Monroy \"el Viejo\", II señor de Valverde y constructor del magnífico castillo de Monroy. …"
+      },
+      {
+        "clave": "patrimonio",
+        "titulo": "Patrimonio",
+        "texto": "El castillo de los condes de Nieva de construcción entre los siglos XIII y XIV, y la iglesia construida entre los siglos XV y XVI.\nIglesia parroquial católica bajo la advocación de Santa María de Fuentes Claras, en la archidiócesis de Mérida-Badajoz, diócesis de Plasencia, arciprestazgo de Jaraíz de la Vera.​\n\nEl Museo del Empalao está situado en una casa tradicional de Valverde, rehabilitada pero respetando sus formas originales, con el fin de mostrar las funciones típicas de una casa verata. Este museo aborda un rito profundo y complejo: \"El Empalao\", sobre el que existen varias interpretaciones sobre su origen y significado. Este museo pertenece a la red de Museos de Identidad de Extremadura. Estos Museos de Identidad, recogen la cultura local más representativa de los pueblos y comarcas extremeños.​"
+      },
+      {
+        "clave": "fiestas",
+        "titulo": "Festividades",
+        "texto": "Se celebran los siguientes eventosː \n\nla cabalgata de Reyes, se hace un portal de Belén viviente por todo el Pueblo y luego los Reyes magos reparten los regalos a los niños;\nSan Blas es una fiesta celebrada cada tres de febrero se le ofrece una misa y una procesión;\nlos carnavales se celebran el Miércoles de Ceniza con una comida de huevos fritos y sardinas en la plaza y por la tarde se celebra un desfile;\nlos Empalaos se celebran cada Jueves Santo y Viernes Santo a las 12 de la noche, son hombres que se visten con un timón hecho con madera de castaño atando fuertemente los brazos a él mediante una soga, incluyendo el torso. Su origen se remonta a la Edad Media cuando la Cofradía de la Vera Cruz salía a las calles en cumplimiento de sus penitencias. Cada empalao porta una corona de espinas en la cabeza, una falda, 2 espadas cruzadas en la espalda, un velo y unas vilortas muy pesadas colgando de las muñecas. Los empalaos realizan su penitencia caminando descalzos por el pueblo y recorriendo las 14 cruces del municipio y arrodillándose ante cada empalao con el que se cruzan. Las mujeres acompañan a cada empalao vestidas de nazarenas vistiendo una tela morada, una corona de espinas en la cabeza y una gran  una cruz de madera. …"
+      }
+    ],
+    "gentilicio": "valverdano",
+    "que_ver": [
+      {
+        "nombre": "castillo de Valverde de la Vera",
+        "url": "https://es.wikipedia.org/wiki/Castillo_de_Valverde_de_la_Vera",
+        "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Valverde_de_la_Vera-Castillo-%28DavidDaguerro%29.JPG/500px-Valverde_de_la_Vera-Castillo-%28DavidDaguerro%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credito": {
+          "autor": "DavidDaguerro de Madrid",
+          "licencia": "CC BY-SA 4.0",
+          "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+          "fuente": "https://commons.wikimedia.org/wiki/File:Valverde_de_la_Vera-Castillo-(DavidDaguerro).JPG"
+        }
+      },
+      {
+        "nombre": "Conjunto Histórico de la Villa de Valverde de Vera",
+        "url": "https://www.wikidata.org/wiki/Q43167961",
+        "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Valverde_de_la_Vera.jpg/500px-Valverde_de_la_Vera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credito": {
+          "autor": "Mochuelo",
+          "licencia": "CC BY-SA 3.0 es",
+          "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "fuente": "https://commons.wikimedia.org/wiki/File:Valverde_de_la_Vera.jpg"
+        }
+      },
+      {
+        "nombre": "iglesia de Santa María de Fuentes Claras",
+        "url": "https://www.wikidata.org/wiki/Q60059565",
+        "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Valverde-vera-012-3.jpg/500px-Valverde-vera-012-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credito": {
+          "autor": "Stegop",
+          "licencia": "CC BY-SA 3.0",
+          "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+          "fuente": "https://commons.wikimedia.org/wiki/File:Valverde-vera-012-3.jpg"
+        }
+      },
+      {
+        "nombre": "Ermita del Cristo del Humilladero, Valverde de la Vera",
+        "url": "https://www.wikidata.org/wiki/Q115902994",
+        "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/J28_737_Ermita_del_Cristo_del_Humilladero.jpg/500px-J28_737_Ermita_del_Cristo_del_Humilladero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credito": {
+          "autor": "Falk2",
+          "licencia": "CC BY-SA 4.0",
+          "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+          "fuente": "https://commons.wikimedia.org/wiki/File:J28_737_Ermita_del_Cristo_del_Humilladero.jpg"
+        }
+      }
+    ]
+  },
+  "texto_ia": "",
+  "notas": "",
+  "fotos": [],
+  "portada": "",
+  "publicar": true,
+  "estado": "visitado",
+  "bonito": false,
+  "magico": false,
+  "revisado": false,
+  "wikidata": "",
+  "creado": "2026-12-25 20:46",
+  "modificado": "2026-12-25 20:46"
+}
