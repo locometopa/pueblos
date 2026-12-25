@@ -1,0 +1,71 @@
+{
+  "slug": "villanueva-de-la-vera",
+  "nombre": "Villanueva de la Vera",
+  "provincia": "Cáceres",
+  "comunidad": "Extremadura",
+  "pais": "España",
+  "lat": 40.128817,
+  "lon": -5.462651,
+  "fechas_visita": [],
+  "wiki": {
+    "titulo": "Villanueva de la Vera",
+    "url": "https://es.wikipedia.org/wiki/Villanueva_de_la_Vera",
+    "extracto": "Villanueva de la Vera es un municipio y localidad española de la provincia de Cáceres, en la comunidad autónoma de Extremadura. El término municipal, ubicado en la parte oriental de La Vera, en la vertiente sur de la sierra de Gredos, tiene una población de 2165 habitantes (INE 2026).",
+    "desambiguacion": false,
+    "wikidata": "Q1629837",
+    "poblacion": 2108,
+    "poblacion_anio": "2025",
+    "altitud": 498,
+    "superficie": 132,
+    "escudo": "https://commons.wikimedia.org/wiki/Special:FilePath/Escudo_de_Villanueva_de_la_Vera.svg?width=160",
+    "secciones": [
+      {
+        "clave": "historia",
+        "titulo": "Historia",
+        "texto": "El origen de la población tuvo lugar durante el período de la repoblación iniciado a finales del siglo XII y principios del siglo XIII, formándose cuatro aldeas: Mesa, Curuela, Salobral y San Antón. Estas dependían política y administrativamente de Plasencia hasta finales del siglo XIII, en que Sancho IV cede las aldeas, junto con otras, al canciller de la Reina, Nuño Pérez de Monroy. Posteriormente, la propiedad irá pasará a su hermano, Fernando, y después a sus herederos hasta que en el siglo XV pasan a manos de los Condes de Nieva, Diego López de Zúñiga y Leonor Niño de Portugal. Bajo este señorío las aldeas se juntan con el nombre de Villanueva y en 1643 compra su independencia al señorío de Valverde, pagando al conde de Nieva 3600 ducados.\nA la caída del Antiguo Régimen la localidad se constituyó en municipio constitucional, conocido entonces como Villanueva de Vera, en la región de Extremadura, que desde 1834 quedó integrado en partido judicial de Jarandilla,​ que en el censo de 1842 contaba con 440 hogares y 2410 vecinos.​ A mediados del siglo XIX, la villa tenía contabilizadas 385 casas.​ Aparece descrita en el decimosexto volumen del Diccionario geográfico-estadístico-histórico de España y sus posesiones de Ultramar de Pascual Madoz de la siguiente manera:"
+      },
+      {
+        "clave": "cultura",
+        "titulo": "Cultura",
+        "texto": "▸ Patrimonio\n\nEn 1982 fue declarado conjunto histórico-artístico todo el municipio.\nAdemás del casco antiguo del pueblo, que conserva muy bien la arquitectura tradicional verata, cabe destacar:\n\nTesoro áureo de la Cañada de Pajares, yacimiento arqueológico de la Edad del Bronce\nLa plaza de Aniceto Marinas. De forma pentagonal, porticada.\nIglesia parroquial católica bajo la advocación de la Inmaculada Concepción, en la archidiócesis de Mérida-Badajoz, diócesis de Plasencia, arciprestazgo de Jaraíz de la Vera.​ Se inició su construcción en el siglo XVI y se finalizó en el XVII. En su interior destacan el retablo barroco churrigueresco y las imágenes de Santa Ana y San Antonio, realizadas por el escultor y arquitecto Aniceto Marinas.\nErmita de San Antón, ubicada en la calle del Barrio.\nErmita del Cristo, situada en la avenida de la Vera, esquina Camino de la Fuente del Castañar. Ha sido reubicada y reconstruida recientemente.\n\n▸ Festividades\nSus fiestas patronales son el 26 de julio, Santa Ana.\nSon de gran popularidad los carnavales, mejor conocidos como «El Peropalo», declarados Fiesta de Interés Turístico Regional.​\nDesde 2002 se viene celebrando cada primavera un encuentro de cultura popular llamado «Guitarvera», en el que participan diferentes pueblos de la zona y algunos de otras partes de España.​\n\n▸ Deporte\nLa asociación deportiva más destacable del municipio es la AD Cura Mora.​"
+      }
+    ],
+    "gentilicio": "partochos",
+    "que_ver": [
+      {
+        "nombre": "Conjunto Histórico Artístico de la Villa de Villanueva de la Vera",
+        "url": "https://www.wikidata.org/wiki/Q43169650",
+        "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Villanueva_de_la_Vera.JPG/500px-Villanueva_de_la_Vera.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credito": {
+          "autor": "Jörn Wendland",
+          "licencia": "Public domain",
+          "url_licencia": "",
+          "fuente": "https://commons.wikimedia.org/wiki/File:Villanueva_de_la_Vera.JPG"
+        }
+      },
+      {
+        "nombre": "ermita de San Antón",
+        "url": "https://www.wikidata.org/wiki/Q53960317",
+        "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Ermita_de_San_Ant%C3%B3n%2C_Villanueva_de_la_Vera.JPG/500px-Ermita_de_San_Ant%C3%B3n%2C_Villanueva_de_la_Vera.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credito": {
+          "autor": "Miguelallarena",
+          "licencia": "CC BY-SA 3.0",
+          "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+          "fuente": "https://commons.wikimedia.org/wiki/File:Ermita_de_San_Ant%C3%B3n,_Villanueva_de_la_Vera.JPG"
+        }
+      }
+    ]
+  },
+  "texto_ia": "",
+  "notas": "",
+  "fotos": [],
+  "portada": "",
+  "publicar": true,
+  "estado": "visitado",
+  "bonito": false,
+  "magico": false,
+  "revisado": false,
+  "wikidata": "",
+  "creado": "2026-12-25 20:44",
+  "modificado": "2026-12-25 20:44"
+}
