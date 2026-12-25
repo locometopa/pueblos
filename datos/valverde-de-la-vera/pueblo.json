@@ -6,7 +6,9 @@
   "pais": "España",
   "lat": 40.122486,
   "lon": -5.494303,
-  "fechas_visita": [],
+  "fechas_visita": [
+    "2026-12-25"
+  ],
   "wiki": {
     "titulo": "Valverde de la Vera",
     "url": "https://es.wikipedia.org/wiki/Valverde_de_la_Vera",
@@ -86,8 +88,39 @@
   },
   "texto_ia": "",
   "notas": "",
-  "fotos": [],
-  "portada": "",
+  "fotos": [
+    {
+      "archivo": "wmy3ej9qd005.jpg",
+      "fecha": "2026-12-25",
+      "pie": "",
+      "original": "1000092488.jpg|4051166"
+    },
+    {
+      "archivo": "wmy3eja2r006.jpg",
+      "fecha": "2026-12-25",
+      "pie": "",
+      "original": "1000092487.jpg|4199067"
+    },
+    {
+      "archivo": "wmy3ejagm007.jpg",
+      "fecha": "2026-12-25",
+      "pie": "",
+      "original": "1000092486.jpg|4126845"
+    },
+    {
+      "archivo": "wmy3ejau3008.jpg",
+      "fecha": "2026-12-25",
+      "pie": "",
+      "original": "1000092485.jpg|4012483"
+    },
+    {
+      "archivo": "wmy3ejb7l009.jpg",
+      "fecha": "2026-12-25",
+      "pie": "",
+      "original": "1000092484.jpg|4532565"
+    }
+  ],
+  "portada": "wmy3ej9qd005.jpg",
   "publicar": true,
   "estado": "visitado",
   "bonito": false,
@@ -95,5 +128,5 @@
   "revisado": false,
   "wikidata": "",
   "creado": "2026-12-25 20:46",
-  "modificado": "2026-12-25 20:46"
+  "modificado": "2026-12-25 20:47"
 }
