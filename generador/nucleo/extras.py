@@ -848,8 +848,8 @@ CSS_ULTIMA = """
 .u-tarjeta{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:0;border-radius:var(--radio);overflow:hidden;
   background:var(--tarjeta);box-shadow:var(--sombra);text-decoration:none;color:var(--tinta);transition:transform .2s}
 .u-tarjeta:hover{transform:translateY(-3px)}
-.u-foto{min-height:280px;background:var(--papel-2)}
-.u-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.u-foto{position:relative;min-height:400px;background:var(--papel-2)}
+.u-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .u-sinfoto{display:grid;place-items:center;height:100%;font:600 80px var(--f-titulo);color:var(--linea)}
 .u-texto{padding:26px 28px;display:flex;flex-direction:column;gap:8px;min-width:0}
 .u-sello{font:600 12px/1 var(--f-texto);letter-spacing:.18em;text-transform:uppercase;color:var(--acento)}
@@ -858,8 +858,8 @@ CSS_ULTIMA = """
 .u-nota{margin:6px 0 0;line-height:1.55;color:var(--tinta-2)}
 .u-nota.mia{color:var(--tinta);font-style:italic}
 .u-nota.mia::before{content:"“";font:600 2.2em/0 var(--f-titulo);color:var(--acento);vertical-align:-.35em;margin-right:4px}
-.u-tira{display:flex;gap:8px;margin-top:8px}
-.u-tira img{width:72px;height:72px;object-fit:cover;border-radius:10px}
+.u-tira{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
+.u-tira img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:10px}
 .u-ver{margin-top:auto;padding-top:10px;font-weight:600;color:var(--acento)}
 @media (max-width:760px){.u-tarjeta{grid-template-columns:1fr}.u-foto{min-height:0;aspect-ratio:16/10}.u-texto{padding:20px}}
 .m-revista .u-tarjeta,.m-album .u-tarjeta{border-radius:2px}

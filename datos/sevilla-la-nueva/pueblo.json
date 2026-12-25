@@ -1,11 +1,11 @@
 {
   "slug": "sevilla-la-nueva",
-  "nombre": "Sevilla la nueva",
+  "nombre": "Sevilla la Nueva",
   "provincia": "Comunidad de Madrid",
   "comunidad": "Comunidad de Madrid",
   "pais": "España",
-  "lat": 40.347245,
-  "lon": -4.097351,
+  "lat": 40.3475,
+  "lon": -4.0286,
   "fechas_visita": [
     "2026-11-26"
   ],
@@ -96,5 +96,5 @@
   "revisado": false,
   "wikidata": "",
   "creado": "2026-11-26 03:36",
-  "modificado": "2026-11-26 07:21"
+  "modificado": "2026-12-25 11:55"
 }

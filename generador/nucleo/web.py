@@ -252,8 +252,10 @@ a{color:var(--acento)}
   margin:22px 0 14px;display:flex;align-items:center;gap:10px}
 .provincia h3::after{content:"";flex:1;height:1px;background:var(--linea)}
 .rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(228px,1fr));gap:18px}
+.todas .rejilla,.pendientes .rejilla{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.todas>h2{margin-bottom:18px}
 .ficha{position:relative;display:block;text-decoration:none;color:#fff;border-radius:14px;overflow:hidden;
-  aspect-ratio:4/5;max-height:380px;background:var(--papel-2);box-shadow:var(--sombra);
+  aspect-ratio:4/5;background:var(--papel-2);box-shadow:var(--sombra);
   transition:transform .22s,box-shadow .22s}
 .ficha:hover{transform:translateY(-4px);box-shadow:0 2px 6px rgba(60,40,20,.14),0 16px 34px rgba(60,40,20,.22)}
 .ficha img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
@@ -374,6 +376,13 @@ a{color:var(--acento)}
 .visor .cerrar{top:6px;right:10px;font-size:34px}
 .visor .ant{left:4px}.visor .sig{right:4px}
 
+@media (max-width:640px){
+  .todas .rejilla,.pendientes .rejilla{grid-template-columns:1fr 1fr;gap:12px}
+  .ficha .cinta{top:9px;left:9px;font-size:9.5px;letter-spacing:.04em;padding:5px 8px}
+  .ficha .sellos{top:auto;right:8px;top:36px}
+  .ficha .pie{padding:12px}.ficha h4{font-size:19px}.ficha .pie p{font-size:12.5px;margin-top:4px}
+}
+
 /* ---- mapa de rascar ---- */
 :root{--rasca:#cfc6b4;--rasca-2:#bdb29c;--pendiente:#2f6f6a}
 @media (prefers-color-scheme:dark){:root{--rasca:#3b3630;--rasca-2:#4a443c;--pendiente:#7fc4bb}}
@@ -392,7 +401,7 @@ a{color:var(--acento)}
   transition:width 1.6s cubic-bezier(.2,.8,.2,1)}
 .progreso small{display:block;margin-top:7px;color:var(--tinta-2);font-size:14px;text-align:right}
 .mapa-marco{position:relative;background:var(--tarjeta);border-radius:16px;box-shadow:var(--sombra);overflow:hidden}
-.mapa-marco svg{display:block;width:100%;height:auto;max-height:min(76vh,700px);margin:0 auto;touch-action:manipulation;
+.mapa-marco svg{display:block;width:100%;height:auto;max-height:min(86vh,820px);margin:0 auto;touch-action:manipulation;
   background:var(--mar)}
 .vecino{fill:var(--vecino);stroke:var(--tarjeta);stroke-width:.6}
 :root{--mar:#eef1ec;--vecino:#e4dccd}
@@ -406,7 +415,7 @@ a{color:var(--acento)}
 .foto-prov{opacity:0;transition:opacity 1.2s ease}
 .foto-prov.ver{opacity:1}
 .velo{fill:var(--rasca);pointer-events:none;transition:opacity 1.2s ease}
-.borde-canarias{fill:none;stroke:var(--linea);stroke-width:1}
+.borde-canarias{fill:var(--mar);stroke:var(--linea);stroke-width:1}
 .chincheta{cursor:pointer}
 .chincheta .zona{fill:transparent;stroke:none}
 .chincheta .punto{transition:transform .15s;transform-box:fill-box;transform-origin:center}
@@ -477,18 +486,18 @@ CSS_RUTAS_M = r"""
 .r-chips{display:flex;flex-wrap:wrap;gap:8px}
 .r-chip{padding:5px 13px;border:1px solid var(--linea);border-radius:999px;background:var(--tarjeta);font-size:14px;color:var(--tinta-2)}
 .hitos{list-style:none;margin:0;padding:0}
-.hito{position:relative;display:flex;gap:18px;padding:0 0 26px}
-.hito::before{content:"";position:absolute;left:17px;top:6px;bottom:-6px;width:2px;background:var(--linea)}
-.hito:last-child::before{display:none}
-.hito .h-punto{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;z-index:1;
+.hitos>.hito{position:relative;display:flex;gap:18px;padding:0 0 26px}
+.hitos>.hito::before{content:"";position:absolute;left:17px;top:6px;bottom:-6px;width:2px;background:var(--linea)}
+.hitos>.hito:last-child::before{display:none}
+.hitos>.hito .h-punto{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;z-index:1;
   background:var(--papel);border:2px solid var(--linea);font:600 14px/1 var(--f-texto);color:var(--tinta-2)}
-.hito.tengo .h-punto{background:var(--acento);border-color:var(--acento);color:#fff}
-.hito .h-cuerpo{padding-top:3px}
-.hito .h-cuerpo h3{margin:0;font:600 19px/1.2 var(--f-titulo,var(--f-texto))}
-.hito .h-cuerpo h3 small{font-weight:500;color:var(--tinta-2);font-size:14px;margin-left:6px}
-.hito .h-nota{margin:4px 0 0;color:var(--tinta-2);font-size:15.5px}
-.hito .h-tengo{display:inline-block;margin-top:7px;font-size:14px;font-weight:600;color:var(--acento);text-decoration:none}
-.hito .h-tengo:hover{text-decoration:underline}
+.hitos>.hito.tengo .h-punto{background:var(--acento);border-color:var(--acento);color:#fff}
+.hitos>.hito .h-cuerpo{padding-top:3px}
+.hitos>.hito .h-cuerpo h3{margin:0;font:600 19px/1.2 var(--f-titulo,var(--f-texto))}
+.hitos>.hito .h-cuerpo h3 small{font-weight:500;color:var(--tinta-2);font-size:14px;margin-left:6px}
+.hitos>.hito .h-nota{margin:4px 0 0;color:var(--tinta-2);font-size:15.5px}
+.hitos>.hito .h-tengo{display:inline-block;margin-top:7px;font-size:14px;font-weight:600;color:var(--acento);text-decoration:none}
+.hitos>.hito .h-tengo:hover{text-decoration:underline}
 /* acceso a las rutas desde la portada */
 .rutas-acceso{margin:22px 0 4px}
 .rutas-acceso a{display:flex;align-items:center;gap:14px;padding:15px 18px;border:1px solid var(--linea);border-radius:16px;
@@ -511,10 +520,10 @@ JS_INDICE = r"""
   function filtrar(){
     var t=(q.value||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
     document.querySelectorAll('.comunidad').forEach(function(sec){
-      var okc=!actual||sec.dataset.comunidad===actual, vis=0;
+      var vis=0;
       sec.querySelectorAll('.ficha').forEach(function(f){
-        var ok=okc&&(!t||f.dataset.buscar.indexOf(t)>-1); f.hidden=!ok; if(ok)vis++;});
-      sec.hidden=!vis;});
+        var ok=(!actual||(f.dataset.c||sec.dataset.comunidad)===actual)&&(!t||f.dataset.buscar.indexOf(t)>-1); f.hidden=!ok; if(ok)vis++;});
+      sec.hidden=!vis; var c=sec.querySelector('.cuantos'); if(c)c.textContent=vis+(vis===1?' pueblo':' pueblos');});
     var nada=document.getElementById('nada'); if(nada) nada.hidden=!!document.querySelector('.ficha:not([hidden])');
   }
   q&&q.addEventListener('input',filtrar);
@@ -551,10 +560,16 @@ JS_MAPA = r"""
 
   (function(geo){
     var proy=d3.geoConicConformalSpain().fitExtent([[10,10],[W-10,H-10]],geo), ruta=d3.geoPath(proy);
+    // Canarias se acerca a la Península (al sur de Portugal) para que el mapa entero se vea más grande
+    function esCan(id){return id==='35'||id==='38';}
+    var bc=ruta.bounds({type:'FeatureCollection',features:geo.features.filter(function(f){return esCan(f.id);})});
+    var esq=proy([-6.9,36.75]), mc=9, dx=esq?esq[0]-mc-bc[1][0]:0, dy=esq?esq[1]+mc-bc[0][1]:0;
+    function mover(id){return esCan(id)?'translate('+dx+','+dy+')':null;}
     var capaVecinos=svg.append('g').attr('class','vecinos');
     if(window.VECINOS_ES) window.VECINOS_ES.features.forEach(function(f){ capaVecinos.append('path').attr('class','vecino').attr('d',ruta(f)); });
     var capaFotos=svg.append('g'), capaProv=svg.append('g'), capaVelo=svg.append('g'), capaPins=svg.append('g');
-    svg.append('path').attr('class','borde-canarias').attr('d',proy.getCompositionBorders());
+    svg.insert('rect','.vecinos + g').attr('class','borde-canarias').attr('x',bc[0][0]+dx-mc).attr('y',bc[0][1]+dy-mc).attr('rx',6)
+      .attr('width',bc[1][0]-bc[0][0]+2*mc).attr('height',bc[1][1]-bc[0][1]+2*mc);
     var orden=0;
     geo.features.forEach(function(f){
       var info=datos.prov[f.id], d=ruta(f);
@@ -563,11 +578,11 @@ JS_MAPA = r"""
         defs.append('clipPath').attr('id',id).append('path').attr('d',d);
         var img=capaFotos.append('image').attr('class','foto-prov').attr('href',info.foto)
           .attr('x',b[0][0]).attr('y',b[0][1]).attr('width',b[1][0]-b[0][0]).attr('height',b[1][1]-b[0][1])
-          .attr('preserveAspectRatio','xMidYMid slice').attr('clip-path','url(#'+id+')');
-        var velo=capaVelo.append('path').attr('class','velo').attr('d',d);
+          .attr('preserveAspectRatio','xMidYMid slice').attr('clip-path','url(#'+id+')').attr('transform',mover(f.id));
+        var velo=capaVelo.append('path').attr('class','velo').attr('d',d).attr('transform',mover(f.id));
         (function(img,velo,n){setTimeout(function(){img.classed('ver',true);velo.style('opacity',0);},400+n*160);})(img,velo,orden++);
       }
-      capaProv.append('path').attr('d',d)
+      capaProv.append('path').attr('d',d).attr('transform',mover(f.id))
         .attr('class','prov '+(info?(info.foto?'destapada':'destapada solo-color'):'tapada'))
         .on('mousemove',function(ev){ if(!tactil) verGlobo(ev,textoProv(f,info)); })
         .on('mouseleave',function(){ if(!tactil) ocultar(); })
@@ -575,7 +590,7 @@ JS_MAPA = r"""
           d3.select(this).classed('elegida',true).raise(); avisoTactil(ev,textoProv(f,info)); mostrarPanel(f); });
     });
     datos.pueblos.forEach(function(p){
-      if(p.lat==null) return; var xy=proy([p.lon,p.lat]); if(!xy) return;
+      if(p.lat==null) return; var xy=proy([p.lon,p.lat]); if(!xy) return; if(esCan(p.prov)) xy=[xy[0]+dx,xy[1]+dy];
       var pos=capaPins.append('g').attr('transform','translate('+xy[0]+','+xy[1]+')');
       var g=pos.append('g').attr('class','escala').append('g').attr('class','chincheta '+p.estado);
       g.append('circle').attr('class','zona').attr('r',11);
@@ -794,7 +809,7 @@ SELLO_MAGICO = ('<svg class="sello-ico magico-ico" viewBox="0 0 24 24" aria-hidd
 
 
 # ---------------------------------------------------------------------------- índice
-def _ficha(p: dict) -> str:
+def _ficha(p: dict, junta: bool = False) -> str:
     buscar = normalizar(f"{p['nombre']} {p['provincia']} {p['comunidad']}")
     pendiente = p.get("estado") == "pendiente"
     lugar = p["provincia"] or p["comunidad"]
@@ -810,6 +825,10 @@ def _ficha(p: dict) -> str:
         visita = fecha_corta(p["fechas_visita"][-1])
     else:
         visita = "Visitado"
+    if junta:     # todas seguidas: arriba la comunidad y, junto a la fecha, la provincia
+        lugar = p["comunidad"] or lugar
+        if p["provincia"] and normalizar(p["provincia"]) != normalizar(p["comunidad"] or ""):
+            visita += f' · {p["provincia"]}'
     cinta = f'<span class="cinta">{e(lugar)}</span>' if lugar else ""
     sellos = ""
     if p.get("bonito"):
@@ -818,7 +837,7 @@ def _ficha(p: dict) -> str:
         sellos += f'<span class="sello-mini magico" title="Pueblo Mágico de España">{SELLO_MAGICO}</span>'
     if sellos:
         sellos = f'<div class="sellos">{sellos}</div>'
-    return (f'<a class="ficha{clase}{" pend" if pendiente else ""}" href="pueblos/{e(p["slug"])}/index.html" data-buscar="{e(buscar)}">'
+    return (f'<a class="ficha{clase}{" pend" if pendiente else ""}" href="pueblos/{e(p["slug"])}/index.html" data-buscar="{e(buscar)}" data-c="{e(p["comunidad"] or "Sin clasificar")}">'
             f'{cuerpo}{cinta}{sellos}<div class="pie"><h4>{e(p["nombre"])}</h4>'
             f'<p>{e(visita)}</p></div></a>')
 
@@ -867,6 +886,14 @@ def _indice(pueblos: list, cfg, pendientes=(), rutas=()) -> str:
             f'<section class="comunidad" id="{slugify(c)}" data-comunidad="{e(c)}">'
             f'<h2>{e(c)} <small>{total} {"pueblo" if total == 1 else "pueblos"}</small></h2>'
             f'<div class="rejilla">{fichas}</div></section>')
+
+    if _DISENO["maqueta"] == "clasica" and pueblos:
+        # una sola rejilla, del último visitado al primero; las comunidades se eligen con los botones
+        orden = sorted(sorted(pueblos, key=lambda x: normalizar(x["nombre"])),
+                       key=lambda x: max(x.get("fechas_visita") or [""]), reverse=True)
+        secciones = [f'<section class="comunidad todas" id="pueblos"><h2>Todos los pueblos '
+                     f'<small class="cuantos">{len(orden)} {"pueblo" if len(orden) == 1 else "pueblos"}</small></h2>'
+                     f'<div class="rejilla">{"".join(_ficha(p, True) for p in orden)}</div></section>']
 
     porcentaje = round(100 * len(prov_visitadas) / total_prov) if total_prov else 0
     datos = json.dumps(_datos_mapa(pueblos, pendientes), ensure_ascii=False).replace("</", "<\\/")
@@ -1027,6 +1054,7 @@ def _pagina_pueblo(p: dict, anterior, siguiente, cfg) -> str:
     if p.get("estado") == "pendiente":
         txt_visitas = ""
     volver = (f'../../index.html#por-visitar' if p.get("estado") == "pendiente"
+              else '../../index.html#pueblos' if _DISENO["maqueta"] == "clasica"
               else f'../../index.html#{slugify(p["comunidad"] or "Sin clasificar")}')
 
     if p.get("portada"):

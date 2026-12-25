@@ -1,6 +1,6 @@
 {
   "slug": "lierganes",
-  "nombre": "Lierganes",
+  "nombre": "Liérganes",
   "provincia": "Cantabria",
   "comunidad": "Cantabria",
   "pais": "España",
@@ -204,5 +204,6 @@
   "publicar": true,
   "estado": "visitado",
   "creado": "2026-10-24 16:10",
-  "modificado": "2026-11-26 01:31"
+  "modificado": "2026-12-25 11:55",
+  "bonito": true
 }
