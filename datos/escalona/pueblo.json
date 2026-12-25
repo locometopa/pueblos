@@ -6,7 +6,9 @@
   "pais": "España",
   "lat": 40.166558,
   "lon": -4.403861,
-  "fechas_visita": [],
+  "fechas_visita": [
+    "2024"
+  ],
   "wiki": {
     "titulo": "Escalona (Toledo)",
     "url": "https://es.wikipedia.org/wiki/Escalona_(Toledo)",
@@ -164,5 +166,5 @@
   "revisado": false,
   "wikidata": "",
   "creado": "2026-11-26 11:12",
-  "modificado": "2026-11-26 14:05"
+  "modificado": "2026-12-25 11:56"
 }
