@@ -141,17 +141,23 @@ a{color:var(--acento)}
 .paisaje .arbol{fill:var(--arbol)}.paisaje .camino{stroke:var(--camino);stroke-width:10;fill:none;stroke-linecap:round;opacity:.8}
 .paisaje .suelo{fill:var(--papel)}
 .paisaje .chimenea{fill:var(--tejado3)}
-.paisaje .humo circle{fill:#efe9dc;opacity:0;filter:blur(1px);transform-box:fill-box;transform-origin:center bottom;
-  animation:humito 7s ease-out infinite}
-.paisaje .humo circle:nth-child(2){animation-delay:2.3s}
-.paisaje .humo circle:nth-child(3){animation-delay:4.6s}
+.paisaje .humo circle{fill:var(--humo,#fbf8f1);opacity:0;filter:blur(.8px);transform-box:fill-box;transform-origin:center;
+  animation:humito 7.5s linear infinite}
+.paisaje .humo circle:nth-child(2){animation-delay:-1.25s}
+.paisaje .humo circle:nth-child(3){animation-delay:-2.50s}
+.paisaje .humo circle:nth-child(4){animation-delay:-3.75s}
+.paisaje .humo circle:nth-child(5){animation-delay:-5.00s}
+.paisaje .humo circle:nth-child(6){animation-delay:-6.25s}
 @keyframes humito{
-  0%{opacity:0;transform:translate(0,0) scale(.35)}
-  12%{opacity:.5}
-  60%{opacity:.3}
-  100%{opacity:0;transform:translate(9px,-48px) scale(1.7)}
+  0%{opacity:0;transform:translate(0,2px) scale(.45)}
+  8%{opacity:.9}
+  35%{opacity:.8;transform:translate(5px,-20px) scale(1.05)}
+  65%{opacity:.5;transform:translate(2px,-42px) scale(1.65)}
+  100%{opacity:0;transform:translate(15px,-70px) scale(2.5)}
 }
-@media (prefers-reduced-motion:reduce){.paisaje .humo circle{animation:none;opacity:.3;transform:translate(3px,-14px) scale(1.1)}}
+@media (prefers-reduced-motion:reduce){.paisaje .humo circle{animation:none;opacity:.7;transform:translate(3px,-10px) scale(.9)}
+  .paisaje .humo circle:nth-child(2){opacity:.5;transform:translate(6px,-25px) scale(1.4)}.paisaje .humo circle:nth-child(n+3){opacity:0}}
+.cabecera.con-dibujo[data-momento="noche"]{--humo:#aab6cc}.cabecera.con-dibujo[data-momento="atardecer"]{--humo:#fff1e2}
 @media (prefers-color-scheme:dark){
   :root{--cielo-1:#0f1830;--cielo-2:#1d2236;--astro:#f1e6c8;--nube:#3a3f55;--colina1:#273029;--colina2:#1f2823;--colina3:#17201a;
     --montana:#222a3a;--tronco:#2e2820;
@@ -982,7 +988,7 @@ def _indice(pueblos: list, cfg, pendientes=(), rutas=()) -> str:
       <rect class="pared2" x="62" y="96" width="58" height="34"/><path class="tejado3" d="M58 98 L91 74 L124 98Z"/>
       <rect class="pared" x="250" y="88" width="64" height="42"/><path class="tejado2" d="M244 90 L282 64 L320 90Z"/>
       <rect class="chimenea" x="298" y="54" width="10" height="20" rx="1.3"/><rect class="chimenea" x="295" y="51" width="16" height="5" rx="2"/>
-      <g class="humo"><circle cx="303" cy="49" r="5.5"/><circle cx="303" cy="49" r="6.5"/><circle cx="303" cy="49" r="5"/></g>
+      <g class="humo"><circle cx="303" cy="47" r="6"/><circle cx="303" cy="47" r="7"/><circle cx="303" cy="47" r="5.5"/><circle cx="303" cy="47" r="6.5"/><circle cx="303" cy="47" r="7"/><circle cx="303" cy="47" r="6"/></g>
       <rect class="ventana" x="264" y="102" width="11" height="13"/><rect class="ventana" x="290" y="102" width="11" height="13"/>
       <rect class="pared2" x="318" y="100" width="48" height="30"/><path class="tejado3" d="M314 102 L342 82 L370 102Z"/>
       <rect class="ventana" x="336" y="110" width="10" height="11"/>

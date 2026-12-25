@@ -123,6 +123,10 @@ CSS = r"""
 .cabecera.con-dibujo[data-navidad][data-momento="noche"]{--cielo-1:#0d1836;--cielo-2:#26355a;--colina1:#34456b;--colina2:#4b6089;--colina3:#7088b0;
   --montana:#253456;--nv:#d5e1f2;--nv-sombra:#4c618c;--nv-abeto:#1d4a35;--nv-camello:#6f5342;--arbol:#223a3a;--camino:#8d94a8;
   --pared:#6d6474;--pared2:#5d5566}
+.cabecera.con-dibujo[data-navidad]{--humo:#8c9cae}
+.cabecera.con-dibujo[data-navidad][data-momento="noche"]{--humo:#b9c5da}
+.cabecera.con-dibujo[data-navidad][data-momento="atardecer"]{--humo:#8f7472}
+.cabecera.con-dibujo[data-navidad][data-momento="amanecer"]{--humo:#a08c9a}
 .nv-nieve{fill:var(--nv)}.nv-borde{stroke:var(--nv);stroke-width:3;stroke-linejoin:round}
 .nv-bola{fill:var(--nv);stroke:var(--nv-sombra);stroke-width:1.2}.nv-sombra{fill:var(--nv-sombra);opacity:.6}
 .nv-brillo{fill:none;stroke:var(--nv);stroke-width:4;opacity:.7}
